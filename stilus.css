@@ -1,0 +1,56 @@
+
+:root {
+            --karacsony-piros: #c0392b;
+            --karacsony-zold: #1e3d33;
+            --arany: #d4af37;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            color: var(--karacsony-zold);
+        }
+
+        .navbar {
+            background-color: var(--karacsony-zold) !important;
+            border-bottom: 3px solid var(--arany);
+        }
+
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('Facts-about-Chrismtas.webp');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;            color: white;
+            text-align: center;
+        }
+
+        .card-img-top {            height: 200px;
+            object-fit: cover;
+        }
+
+        .btn-primary {
+            background-color: var(--karacsony-piros);
+            border: none;
+        }
+
+        .btn-primary:hover {
+            background-color: #a93226;        }
+
+        footer {
+            background-color: var(--karacsony-zold);
+            color: white;
+            padding: 2rem 0;
+        }
+
+        button a{
+            text-decoration: none;
+            color: white;
+        }
